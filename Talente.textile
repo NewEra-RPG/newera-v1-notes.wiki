@@ -1,8 +1,8 @@
 # Talente
 
-Anzahl lernbarer Talente *[Intelligenz](../Attribute#Intelligenz) + Level*
+Anzahl lernbarer Talente *[Erkenntnis](../Attribute#Erkenntnis) + Level*
 
-Anzahl verfügbarer Talentpunkte (TP): *[Erkenntnis](../Attribute#Erkenntnis) &times; Level*
+Anzahl verfügbarer Talentpunkte (TP): *[Bildung](../Attribute#Bildung) &times; Level*
 
 
 | Stufe | Würfel | TP |
