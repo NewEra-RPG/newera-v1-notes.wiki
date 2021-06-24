@@ -1,6 +1,8 @@
 # Talente
 
-Talentpunkte (TP) erhält ein Charakter: *Intelligenz-Stufe &times; Level*
+Anzahl lernbarer Talente *[Intelligenz](../Attribute#Intelligenz) + Level*
+
+Anzahl verfügbarer Talentpunkte (TP): *[Erkenntnis](../Attribute#Erkenntnis) &times; Level*
 
 
 | Stufe | Würfel | TP |
