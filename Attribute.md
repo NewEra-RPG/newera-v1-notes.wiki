@@ -4,10 +4,10 @@
 
 | Primäres Attribut | Primäres Attribut |Sekundäres Attribut |
 | -- | -- | -- |
-| Kraft | Geschicklichkeit | Athletik |
-| Geschicklichkeit | Wahrnehmung | Präzision |
-| Wahrnehmung | Intelligenz | Erkenntnis |
-| Intelligenz | Wille | Charisma |
+| Kraft | Geschick | Athletik |
+| Geschick | Wahrnehmung | Präzision |
+| Wahrnehmung | Bildung | Erkenntnis |
+| Bildung | Wille | Charisma |
 | Wille | Kraft | Zähigkeit |
 
 ## Verwendung
@@ -56,15 +56,19 @@ Situationen:
   + Fuß- und Schleifspuren
 
 
-### Intelligenz
+### Bildung
 
 Mechaniken:
-* Anzahl lernbarer Talente
-* Eingebung (Spielleiter gibt einen Hinweis)
+* Talentpunkte
 
 Situationen:
 * Allgemeinwissen
-* komplexe Zusammenhänge verstehen
+  + wichtige Personen und Fraktionen
+  + Pflanzen, Tiere
+  + geschichtliche Ereignisse
+  + Mythen, Bräuche, etc.
+  + Taktik
+* Wissen aneignen, systematisch recherchieren
 * Formulierung von Reden und Dokumenten
 
 ### Wille
@@ -116,13 +120,14 @@ Situationen:
 ### Erkenntnis
 
 Mechaniken:
-* Talentpunkte
+* Anzahl lernbarer Talente
+* Eingebung (Spielleiter gibt einen Hinweis)
 
 Situationen:
 * Gefühle und Handlungen nachvollziehen
   + Trauer, Wut, Schmerz, Freude, etc. erkennen
   + Täuschung vermuten
-* einfache Zusammenhänge erkennen
+* Zusammenhänge erkennen
 * Verständnis von Fremdsprachen
 
 ### Charisma
