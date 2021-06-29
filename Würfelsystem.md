@@ -20,16 +20,12 @@ Besitzt man eine benötigte Fertigkeit nicht, würfelt man grundsätzlich nur de
 
 ## Vorteils-Pool
 
-Der Vorteilspool besteht anfangs aus 1d6.  
+Der Vorteilspool besteht anfangs aus dem neutralen Wert von 1d6.  
 Für jeden Vorteil, der durch Talente, Ausrüstung oder Situationen gewährt wird, wird dem Pool 1d6 hinzugefügt.
 
-Solange ein Charakter insgesamt im Vorteil ist, wird der höchste Würfel aus dem Pool verwendet und zum Gesamtergebnis addiert.  
-Sobald ein Charakter insgesamt im Nachteil ist, wird der niedrigste Würfel aus dem Pool verwendet und zum Gesamtergebnis addiert.
+Solange ein Charakter insgesamt im Vorteil ist, werden die beiden höchsten Würfel aus dem Pool verwendet und zum Gesamtergebnis addiert.  
+Sobald ein Charakter insgesamt im Nachteil ist, werden die beiden niedrigsten Würfel aus dem Pool verwendet und zum Gesamtergebnis addiert.
 
-
-## Meisterschaft
-
-Besitzt ein Charakter die Meisterschaft eines Talents, kann er die zwei höchsten bzw. niedrigsten Würfel seines Vorteilspools zu seinem Wurfergebnis addieren.
 
 ## Kritische Erfolge und Fehlschläge
 
@@ -38,3 +34,8 @@ Erfolge und Fehlschläge können kritisch werden und sich je nach Situtation wei
 Für jede 1 im Vorteils-Pool verbessert sich ein Erfolg um eine Stufe.
 
 Für jede 6 im Vorteils-Pool verschlimmert sich ein Fehlschlag um eine Stufe.
+
+
+## Meisterschaft
+
+Besitzt ein Charakter die Meisterschaft eines Talents, kann er bei dessen Verwendung zwei Fertigkeitswürfel würfeln und das höhere Ergebnis verwenden.
