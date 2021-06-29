@@ -20,11 +20,23 @@ Besitzt man eine benötigte Fertigkeit nicht, würfelt man grundsätzlich nur de
 
 ## Vorteils-Pool
 
-Der Vorteilspool besteht anfangs aus dem neutralen Wert von 1d6.  
+Der Vorteilspool besteht anfangs aus dem neutralen Wert von 2d6.  
 Für jeden Vorteil, der durch Talente, Ausrüstung oder Situationen gewährt wird, wird dem Pool 1d6 hinzugefügt.
 
 Solange ein Charakter insgesamt im Vorteil ist, werden die beiden höchsten Würfel aus dem Pool verwendet und zum Gesamtergebnis addiert.  
 Sobald ein Charakter insgesamt im Nachteil ist, werden die beiden niedrigsten Würfel aus dem Pool verwendet und zum Gesamtergebnis addiert.
+
+| Stufe | Würfel |
+| --: | --: |
+| ... | ... |
+| -3 | 5d6, 2 niedrigste behalten |
+| -2 | 4d6, 2 niedrigste behalten |
+| -1 | 3d6, 2 niedrigste behalten |
+| 0 | 2d6 |
+| +1 | 3d6, 2 höchste behalten |
+| +2 | 4d6, 2 höchste behalten |
+| +3 | 5d6, 2 höchste behalten |
+| ... | ... |
 
 
 ## Kritische Erfolge und Fehlschläge
