@@ -6,8 +6,8 @@
 | -- | -- | -- |
 | Kraft | Geschick | Athletik |
 | Geschick | Wahrnehmung | Präzision |
-| Wahrnehmung | Bildung | Erkenntnis |
-| Bildung | Wille | Charisma |
+| Wahrnehmung | Wissen| Erkenntnis |
+| Wissen| Wille | Charisma |
 | Wille | Kraft | Zähigkeit |
 
 ## Verwendung
@@ -56,7 +56,7 @@ Situationen:
   + Fuß- und Schleifspuren
 
 
-### Bildung
+### Wissen
 
 Mechaniken:
 * Talentpunkte
