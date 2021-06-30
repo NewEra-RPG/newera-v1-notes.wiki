@@ -20,6 +20,7 @@
 | Spähen | Bewegung Entdecken, Suchen, Wache Halten | Wahrnehmung |
 | Sprache | Reden formulieren, Sprachen erlernen, Bedeutungen erraten | Erkenntnis |
 | Stangenwaffen | Speere, Spieße, Lanzen, Stäbe | Geschick |
+| Stemmen | Tragen, Aufbrechen, Schieben, Ziehen | Kraft |
 | Täuschen | Lügen, Verkleiden, Nachahmen | Charisma |
 | Tierkunde | Tiere anlocken, beruhigen oder provozieren, einschätzen und trainieren | Erkenntnis |
 | Weltkunde | Wege finden, Landschaften kennen | Wissen |
