@@ -2,21 +2,19 @@
 
 Grundsätzlich wirft man Fertigkeits-Würfel und Vorteils-Würfel zusammen.
 
-## Fertigkeits-Würfel
+## Fertigkeits-Bonus
 
-Besitzt man eine benötigte Fertigkeit nicht, würfelt man grundsätzlich nur den Vorteilspool.
+Fertigkeiten geben einen statischen Bonus von +2 je Stufe.
 
-| Fertigkeits-Stufe | Würfel | passiv |
+| Fertigkeits-Stufe | Bonus | FP |
 | --: | --: | --: |
 | 0| &mdash; | 0 |
-| 1 | 1d4 | +2 |
-| 2 | 1d6 | +3 |
-| 3 | 1d8 | +4 |
-| 4 | 1d10 | +5 |
-| 5 | 1d12 | +6 |
-| 6 | 1d16 | +8 |
-| 7 | 1d20 | +10 |
-
+| 1 | +2 | 1 |
+| 2 | +4 | 2 |
+| 3 | +6 | 3 | 
+| 4 | +8 | 4 |
+| 5 | +10 | 6 |
+| 6 | +12 | 10 |
 
 ## Vorteils-Pool
 
@@ -28,16 +26,18 @@ Sobald ein Charakter insgesamt im Nachteil ist, werden die beiden niedrigsten W�
 
 | Stufe | Würfel |
 | --: | --: |
-| ... | ... |
-| -3 | 5d6, 2 niedrigste behalten |
-| -2 | 4d6, 2 niedrigste behalten |
-| -1 | 3d6, 2 niedrigste behalten |
+| &vellip; | &vellip; |
+| -3 | 5d6 |
+| -2 | 4d6 |
+| -1 | 3d6 |
 | 0 | 2d6 |
-| +1 | 3d6, 2 höchste behalten |
-| +2 | 4d6, 2 höchste behalten |
-| +3 | 5d6, 2 höchste behalten |
-| ... | ... |
+| +1 | 3d6 |
+| +2 | 4d6 |
+| +3 | 5d6 |
+| &vellip; | &vellip; |
 
+Besitzt man eine benötigte Fertigkeit nicht, behält man nur einen Würfel (den niedrigsten, wenn man im Nachteil ist, sonst den höchsten.)  
+Besitzt man die Meisterschaft eines Talents, so erhält man zusätzlich 1d6 und behält immer drei Würfel.
 
 ## Kritische Erfolge und Fehlschläge
 
@@ -46,8 +46,3 @@ Erfolge und Fehlschläge können kritisch werden und sich je nach Situtation wei
 Für jede 1 im Vorteils-Pool verbessert sich ein Erfolg um eine Stufe.
 
 Für jede 6 im Vorteils-Pool verschlimmert sich ein Fehlschlag um eine Stufe.
-
-
-## Meisterschaft
-
-Besitzt ein Charakter die Meisterschaft eines Talents, kann er bei dessen Verwendung zwei Fertigkeitswürfel würfeln und das höhere Ergebnis verwenden.
