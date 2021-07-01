@@ -1,2 +1,18 @@
 # Talente
 
+## Situationstalente
+
+| Name | Beschreibung | Typische Fertigkeiten | Vorraussetzungen (Meisterschaft) |
+| -- | -- | -- | -- |
+| Balancieren | schmale und rutschige Wege überqueren | Akrobatik | Präzision 7 (13) |
+| Fallenstellen | Fallen entdecken, bauen, aufstellen und entschärfen | Naturkunde, Mechanik | Präzision 7 (13) |
+| Schlossknacken | Schlösser Öffnen oder Manipulieren | Mechanik | Präzision 7 (13) |
+| Springen | Hoch- und Weitpsrung, Kunstssprünge, Abrollen | Akrobatik | Athletik 7 (13) |
+
+
+## Spezialtalente
+
+| Name | Effekt (Meisterschaft) | Vorraussetzungen (Meisterschaft) |
+| -- | -- | -- |
+| Abhärtung | Gesundheit +4 (+10) | Zähigkeit 11 (16) |
+| Abrollen | Fallschaden -1 Feld (-2 Felder) | Athletik 10 (15) |
