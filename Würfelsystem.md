@@ -4,17 +4,8 @@ Grundsätzlich wirft man Fertigkeits-Würfel und Vorteils-Würfel zusammen.
 
 ## Fertigkeits-Bonus
 
-Fertigkeiten geben einen statischen Bonus von +2 je Stufe.
+Fertigkeiten geben einen statischen Bonus von +1 je Stufe und können bis Stufe 7 gesteigert werden (entspricht Erwartungswert von 2d6).
 
-| Fertigkeits-Stufe | Bonus | FP |
-| --: | --: | --: |
-| 0| &mdash; | 0 |
-| 1 | +2 | 1 |
-| 2 | +4 | 2 |
-| 3 | +6 | 3 | 
-| 4 | +8 | 4 |
-| 5 | +10 | 6 |
-| 6 | +12 | 10 |
 
 ## Vorteils-Pool
 
