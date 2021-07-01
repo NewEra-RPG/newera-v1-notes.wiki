@@ -2,13 +2,16 @@
 
 | Name | Beschreibung | Standard-Attribut |
 | -- | -- | -- |
-| Akrobatik | Gleichgewicht, Kunststücke, Sprünge, Fall Abrollen | Athletik |
+| Akrobatik | Gleichgewicht, Sprünge, Fall Abrollen | Athletik |
+| Auftreten | rhetorische, musikalische oder tänzerische Darbietung | Charisma |
+| Beherrschen | Furcht, Verführung, Schmerz, Verwirrung widerstehen | Wille |
 | Beobachten | Bewegung Entdecken, Suchen, Wache Halten | Wahrnehmung |
 | Chemie | chemische Substanzen extrahieren und verbinden | Wissen |
-| Empathie|  Emotionen erkennen, Trösten, Handlungen nachvollziehen | Erkenntnis|
-| Fernwaffen | Bogen, Armbrust, Pistole, Gewehr, Geschütze| Präzision |
+| Empathie | Emotionen erkennen, Trösten, Handlungen nachvollziehen | Erkenntnis|
+| Fernwaffen | Bogen, Armbrust, Pistole, Gewehr, Geschütze | Präzision |
+| Feinmotorik | Knoten knüpfen/öffnen, Taschentricks, Diebstahl | Präzision |
 | Führen | zu Handlungen antreiben, Moral verbessern, Gruppen organisieren | Charisma |
-| Geographie| Wege finden, Landschaften, Gesteine und Böden kennen, Wetter einschätzen | Wissen |
+| Geographie | Wege finden, Landschaften, Gesteine und Böden kennen, Wetter einschätzen | Wissen |
 | Geschichte | historische Ereignisse, Personen, Dynastien einordnen | Wissen |
 | Geselligkeit | Freunde finden, Verführen, Gerüchte austauschen | Charisma |
 | Heimlichkeit | Verstecken, Schleichen, Tarnen | Geschick |
