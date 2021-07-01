@@ -25,5 +25,5 @@
 | Stemmen | Tragen, Aufbrechen, Schieben, Ziehen | Kraft |
 | Täuschen | Lügen, Verkleiden, Nachahmen | Charisma |
 | Tierkunde | Tiere anlocken, beruhigen oder provozieren, einschätzen und trainieren | Erkenntnis |
-| Werfen | Steine, Wurfmesser-, -äxte, -speere | Geschick |
+| Wurfwaffen | Steine, Wurfmesser-, -äxte, -speere | Geschick |
 | Wuchtwaffen | Stöcke, Keulen, Hämmer | Athletik |
