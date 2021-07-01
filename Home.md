@@ -11,13 +11,3 @@
 * einfache "Würfel-Booster"-Talente reduzieren, dafür mehr interessante Talente hinzufügen
 * Trefferzonen abschaffen und Rüstung vereinfachen
 * Kampfregeln vervollständigen
-
-## Kapitel
-
-[Attribute](Attribute)
-
-[Fertigkeiten](Fertigkeiten)
-
-[Talente](Talente)
-
-[Rüstung](Rüstung)
