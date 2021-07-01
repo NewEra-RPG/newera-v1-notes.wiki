@@ -15,12 +15,12 @@
 | Geselligkeit | Freunde finden, Verführen, Gerüchte austauschen | Charisma |
 | Heilkunde | Erste Hilfe, Wunden versorgen, Krankheiten behandeln | Wissen |
 | Heimlichkeit | Verstecken, Schleichen, Tarnen | Geschick |
-| Holzverarbeitung | Holz sammeln und zuschneiden, hölzerne Waffen, Werkzeuge, Fahrzeuge und Gebäude herstellen, verändern, einschätzen und reparieren | Erkenntnis |
+| Holzverarbeitung | Holz sammeln und zuschneiden, hölzerne Waffen, Werkzeuge, Fahrzeuge und Gebäude herstellen, verändern, einschätzen und reparieren | Athletik |
 | Klettern | Bäume, Felsen, Fassaden erklimmen; Festhalten | Athletik |
 | Klingenwaffen | Messer, Schwerter, Säbel | Geschick |
 | Lenken | Landfahrzeuge fahren, Reit-, Zug- und Lasttiere führen | Geschick |
 | Mechanik | Fallen, Schlösser, Geräte und Maschinen bedienen | Präzision |
-| Metallverarbeitung | Erze erkennen und schmelzen, metallische Waffen, Werkzeuge und Rüstungen herstellen, verändern, einschätzen und reparieren | Erkenntnis |
+| Metallverarbeitung | Erze erkennen und schmelzen, metallische Waffen, Werkzeuge und Rüstungen herstellen, verändern, einschätzen und reparieren | Athletik |
 | Nahkampf | Schlagen, Treten, Ringen | Athletik |
 | Nahrungszubereitung | Kochen und Backen, Konservieren, Schlachten | Erkenntnis |
 | Naturkunde | Fährtenlesen, Nahrung und Feuerholz finden | Erkenntnis |
@@ -28,7 +28,7 @@
 | Sprache | Reden formulieren, Sprachen erlernen, Bedeutungen erraten | Erkenntnis |
 | Stangenwaffen | Speere, Spieße, Lanzen, Stäbe | Geschick |
 | Stemmen | Tragen, Aufbrechen, Schieben, Ziehen | Kraft |
-| Stoffverarbeitung | Fäden spinnen, Kleidung, Zelte, Segel und Gegenstände aus Stoffen herstellen, verändern, einschätzen und reparieren |
+| Stoffverarbeitung | Fäden spinnen, Kleidung, Zelte, Segel und Gegenstände aus Stoffen herstellen, verändern, einschätzen und reparieren | Präzision |
 | Täuschen | Lügen, Verkleiden, Nachahmen | Charisma |
 | Tierkunde | Tiere anlocken, beruhigen oder provozieren, einschätzen und trainieren | Erkenntnis |
 | Weltkunde| Wege finden, Landschaften, Gesteine und Böden kennen, Wetter einschätzen | Wissen |
