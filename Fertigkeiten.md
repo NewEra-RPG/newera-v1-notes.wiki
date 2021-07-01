@@ -2,6 +2,7 @@
 
 | Name | Beschreibung | Standard-Attribut |
 | -- | -- | -- |
+| Alte Welt | Legenden, Orte und Technologien der Alten Welt | Wissen |
 | Akrobatik | Gleichgewicht, Kunststücke, Sprung oder Fall Abrollen | Athletik |
 | Chemie| chemische Substanzen extrahieren und verbinden | Wissen |
 | Fernwaffen | Bogen, Armbrust, Pistole, Gewehr, Geschütze| Präzision |
