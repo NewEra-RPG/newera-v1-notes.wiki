@@ -2,7 +2,7 @@
 
 ## Basis-Rüstungen
 
-| Name | Schutz | Gewicht | Einschränkung | Grundpreis | Modifikationspreis |
+| Name | Schutz | Gewicht | Einschränkung | Preis | Modifikationspreis |
 | -- | --: | --: | --: | --: | --: |
 | Kleidung | 1 | 0 | | 100 | 50 |
 | Leichte Rüstung | 3 | 2 | | 300 | 100 |
@@ -56,3 +56,33 @@ Der Kostenfaktor steigt je nach Anzahl der Modifikationen an:
 | Leichte Rüstung | 1 |
 | Mittlere Rüstung | 2 |
 | Schwere Rüstung | 4 |
+
+## Beispiele
+
+### Seiltänzer-Kleidung
+
+Luftige Kleidung, die +2 auf Akrobatik und +1 auf Auftreten gibt:
+
+2 Slots "zugeschnitten Akrobatik" und 1 Slot "zugeschnitten Auftreten"
+
+Preis = Grundpreis 100 + Modifikationspreis 50 * Slotpreisfaktor 6 = 100 + 300 = 400
+
+
+### Waldläufer-Rüstung
+
+Eine leichte Lederrüstung mit Schießhandschuhen, die +2 auf Fernwaffen geben:
+
+Leichte Rüstung + 2 Slots "zugeschnitten Fernwaffen"  
+
+Gesamtpreis = Grundpreis 100 + Modifikationspreis 50 * Slot-Preisfaktor 3 = 100 + 150 = 250
+
+
+### Schwere Lanzenreiter-Rüstung
+
+Eine schwere, verstärkte Rüstung mit Lanzeneinlage:
+
+Rüstung mit 2 Slots "verstärkt" und 1 Slot "zugeschnitten Stangenwaffen":
+
+Gesamtpreis = Grundpreis 3000 + Modifikationspreis 600 * Slotpreisfaktor 6 = 3000 + 3600 = 6600  
+Schutz = Grundschutz 10 + verstärkt 1 * 2 = 12  
+Gewicht = Grundgewicht 12 + verstärkt 3 * 2 = 18
