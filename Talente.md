@@ -18,5 +18,5 @@
 
 | Name | Effekt (Meisterschaft) | Vorraussetzungen (Meisterschaft) |
 | -- | -- | -- |
-| Abhärtung | Gesundheit +4 (+10) | Zähigkeit 11 (16) |
+| Abhärtung | Gesundheit +4 (+10) | Zähigkeit 10 (15) |
 | Abrollen | Fallschaden -1 Feld (-2 Felder) | Athletik 10 (15) |
