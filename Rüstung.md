@@ -28,10 +28,10 @@ Der Kostenfaktor steigt je nach Anzahl der Modifikationen an:
 
 | Rüstung | maximale Slots | ausgeschlossene Fertigkeiten |
 | -- | --: | -- |
-| Kleidung | 3 | Beherrschung, Empathie, Sprache |
-| Leichte Rüstung | 2 | wie Kleidung |
-| Mittlere Rüstung | 1 | wie Kleidung + Akrobatik, Fingerfertigkeit, Heimlichkeit, Klettern, Schwimmen |
-| Schwere Rüstung | 1 | wie Mittlere Rüstung |
+| Kleidung | 5 | Beherrschung, Empathie, Sprache |
+| Leichte Rüstung | 4 | wie Kleidung |
+| Mittlere Rüstung | 3 | wie Kleidung + Akrobatik, Fingerfertigkeit, Heimlichkeit, Klettern, Schwimmen |
+| Schwere Rüstung | 2 | wie Mittlere Rüstung |
 
 
 ### verstärkt
