@@ -3,9 +3,8 @@
 ## Initiative
 
 Charaktere treten in den Kampf ein, wie es erzählerisch Sinn ergibt:
-+ vorgewarnte Verteidiger zuerst
-+ Angreifer anschließend
-+ überraschte Verteidiger danach
++ Angreifer zuerst
++ Verteidiger danach
 + weitere Verbündete auf beiden Seiten je nach Nähe zum Konflikt
 
 Initiative wird beim Kampf-Start nur gewürfelt, wenn mehrere Charaktere gleichzeitig in den Kampf eintreten würden.
@@ -35,3 +34,4 @@ Eine Runde besteht aus den Zügen aller gerade am Kampf beteiligten Charaktere.
 | Pfeil einlegen | Schnelle Aktion |
 | Leichte Armbrust/Pistole nachladen | Standard-Aktion |
 | Schwere Armbrust/Gewehr nachladen | Runde |
+
