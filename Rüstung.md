@@ -26,6 +26,35 @@ Der Kostenfaktor steigt je nach Anzahl der Modifikationen an:
 
 +1 auf eine Fertigkeit
 
+Anwendbar auf:
+
++ alle Handwerksfertigkeiten:
+  + Chemie
+  + Holzverarbeitung
+  + Nahrungszubereitung
+  + Metallverarbeitung
+  + Stoffverarbeitung
++ alle Kampffertigkeiten
+  + Fernwaffen
+  + Klingenwaffen
+  + Nahkampf
+  + Stangenwaffen
+  + Wurfwaffen
+  + Wuchtwaffen
++ weitere auf Charisma, Geschick, Präzision, Athletik oder Kraft basierende Fertigkeiten:
+  + Akrobatik
+  + Auftreten
+  + Fingerfertigkeit
+  + Führung
+  + Geselligkeit
+  + Heimlichkeit
+  + Lenken
+  + Klettern
+  + Mechanik
+  + Schwimmen
+  + Stemmen
+  + Täuschen
+
 | Rüstung | maximale Slots | ausgeschlossene Fertigkeiten |
 | -- | --: | -- |
 | Kleidung | 5 | |
