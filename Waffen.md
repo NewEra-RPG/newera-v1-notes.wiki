@@ -16,21 +16,20 @@ Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel währ
 
 ## Basis-Waffen
 
-### Schadenstypen
+### Waffentypen
 
 | Typ | Eigenschaften |
 | -- | -- |
-| Schnitt | hoher Schadenswürfel |
-| Wucht | hoher Kraftbonus |
-| Stich | hoher kritischer Schadenswürfel |
-| Geschoss | hoher Schadensbonus |
+| Nahkampfwaffe | kann mit Nahkampf verwendet werden, Vorteil im Ringkampf |
+| Klingenwaffe | Nahkampf-Verteidigungsbonus |
+| Schlagwaffe | hoher Kraftbonus |
+| Stangenwaffe | Reichweitevorteil im Nahkampf, hoher kritischer Schaden |
+| Wurfwaffe | ein bisschen Reichweite, hoher kritischer Schaden |
+| Fernwaffe | viel Reichweite |
+| Schild | Nahkampf- und Fernkampf-Verteidigungsbonus |
 
 ## Eigenschaften
 
-### Stangenwaffe
-
-+ einhändig: 1.5 Felder Reichweite
-+ zweihändig: 2.5 Felder Reichweite
 
 
 ## Cheat Sheet: Kraftbonus
