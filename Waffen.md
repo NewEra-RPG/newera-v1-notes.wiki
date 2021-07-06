@@ -1,6 +1,39 @@
 # Waffen
 
-## Kraftbonus
+## Waffen-Effekte
+
+### Schaden
+Verursacht Wunden in höhe von Schadenswürfel + Schadensbonus/Kraftbonus.
+
+### Bedrohung
+Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel außerhalb seines Zuges angreifen kann.  
+Um dies zu nutzen, darf der Charakter noch nicht in einen Kampf verwickelt oder anderweitig beschäftigt sein.  
+Außerdem muss das Ziel sich durch ein bedrohtes Feld an dem Charakter vorbei oder auf diesen zu bewegen.
+
+### Reichweite
+Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel während seines Zuges angreifen kann.
+
+
+## Basis-Waffen
+
+### Schadenstypen
+
+| Typ | Eigenschaften |
+| -- | -- |
+| Schnitt | hoher Schadenswürfel |
+| Wucht | hoher Kraftbonus |
+| Stich | hoher kritischer Schadenswürfel |
+| Geschoss | hoher Schadensbonus |
+
+## Eigenschaften
+
+### Stangenwaffe
+
++ einhändig: 1.5 Felder Reichweite
++ zweihändig: 2.5 Felder Reichweite
+
+
+## Cheat Sheet: Kraftbonus
 
 | Differenz | 1/6 | 1/5 | 1/4 | 1/3 | 1/2 | 2/3 | 1 | 1 1/2 | 2 |
 | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
