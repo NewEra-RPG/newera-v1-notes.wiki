@@ -7,9 +7,9 @@ Grundsätzlich wirft man Fertigkeits-Würfel und Vorteils-Würfel zusammen.
 Fertigkeiten geben einen statischen Bonus von +1 je Stufe und können bis Stufe 7 gesteigert werden (entspricht Erwartungswert von 2d6).
 
 
-## Vorteils-Pool
+## Würfelpool
 
-Der Vorteilspool besteht anfangs aus dem neutralen Wert von 2d6.  
+Der Würfelpool besteht anfangs aus dem neutralen Wert von 2d6.  
 Für jeden Vorteil, der durch Talente, Ausrüstung oder Situationen gewährt wird, wird dem Pool 1d6 hinzugefügt.
 
 Solange ein Charakter insgesamt im Vorteil ist, werden die beiden höchsten Würfel aus dem Pool verwendet und zum Gesamtergebnis addiert.  
@@ -37,3 +37,17 @@ Erfolge und Fehlschläge können kritisch werden und sich je nach Situtation wei
 Für jede 1 im Vorteils-Pool verbessert sich ein Erfolg um eine Stufe.
 
 Für jede 6 im Vorteils-Pool verschlimmert sich ein Fehlschlag um eine Stufe.
+
+
+## Schicksalswürfel
+Ein Schicksalswürfel ist jeweils 1d20.  
+Ein Charakter kann einen oder mehrere Schicksalswürfel einsetzen und das Ergebnis anstelle seines Vorteils-Pools verwenden.
+
+
+## Höchste erreichbare Werte:
++ Attribute: 24
++ Fertigkeiten: 7
++ Ausrüstung: 5
++ Würfel (Meisterschaft): 18 (20 mit Schicksalwürfel)
+
+= 54 (56 mit Schicksalswürfel)
