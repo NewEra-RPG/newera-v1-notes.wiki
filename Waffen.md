@@ -30,6 +30,24 @@ Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel währ
 
 ## Eigenschaften
 
+## Fernwaffen-Schwierigkeit
+
+Kurzschuss: ab 1 Feld (Nachteil, wenn Gegner in Nahkampf-Reichweite), immer 15  
+Kernschuss: ab 10 Felder; 20 + (Felder / 10) * 5  
+Weitschuss: ab 50 Felder; 40 + (Felder / 25) * 4
+
+| Felder | SG |
+| --: | --: |
+| 1-9 | 15 |
+| 10-19 | 20 |
+| 20-29 | 25 |
+| 30-39 | 30 |
+| 40-49 | 35 |
+| 50-74 | 40 |
+| 75-99 | 44 |
+| 100-124 | 48 |
+| 125-149 | 52 |
+| 150+ | 56 |
 
 
 ## Cheat Sheet: Kraftbonus
@@ -64,4 +82,3 @@ Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel währ
 Standard-Level ist 10. Höchstes Erreichbares Level für menschliche Charaktere ist 24.  
 Die leichteste Waffe hat eine Mindest-Kraft von 6. Relevant sind also Differenz-Werte bis höchstens 18.  
 Die schwere zweihändige Waffen fangen bei 12 an, höchster relevanter Differenz-Wert ist also 12.
-
