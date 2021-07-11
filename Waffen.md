@@ -32,22 +32,23 @@ Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel währ
 
 ## Fernwaffen-Schwierigkeit
 
-Kurzschuss: ab 1 Feld (Nachteil, wenn Gegner in Nahkampf-Reichweite), immer 15  
-Kernschuss: ab 10 Felder; 20 + (Felder / 10) * 5  
-Weitschuss: ab 50 Felder; 40 + (Felder / 25) * 4
+### Bogen, Armbrust
 
-| Felder | SG |
-| --: | --: |
-| 1-9 | 15 |
-| 10-19 | 20 |
-| 20-29 | 25 |
-| 30-39 | 30 |
-| 40-49 | 35 |
-| 50-74 | 40 |
-| 75-99 | 44 |
-| 100-124 | 48 |
-| 125-149 | 52 |
-| 150+ | 56 |
+Kernschuss: bis 30 Felder; 15 + 1 je volle 2 Felder bzw 15 + 1 je volle 4 Meter
+Weitschuss: über 30 Felder: 30 + 1 je Feld
+
+| Felder | Meter | SG |
+| --: | --: | --: |
+| 1-2 | 2-5 | 15 |
+| 3-4 | 6-9 | 16 |
+| 5-6 | 10-13 | 17 |
+| 10-11 | 20-23 | 20 |
+| 20-21 | 40-43 | 25 |
+| 30 | 60-61 | 30 |
+| 40 | 80-81 | 40 |
+| 50 | 100-101 | 50 |
+| &vellip; | &vellip; |
+
 
 
 ## Cheat Sheet: Kraftbonus
