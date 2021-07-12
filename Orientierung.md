@@ -42,9 +42,12 @@ Erkenntnis + Weltkunde
 
 | Ergebnis | Effekt |
 | -- | -- |
-| Erfolg | Du findest den Ort. Du kannst auf eine Tages|
+| Erfolg | Du findest den Ort auf Anhieb und ohne fremde Hilfe. |
 | &vellip; | Dir fallen verschiedene Wege oder nützliche Zwischenstops ein. |
 | Fehlschlag | Du erreichst dein Ziel nach einem Umweg und etwa anderthalbfacher Reisezeit. |
 | +1 | Du gehst mehrere Umwege und erreichst dein Ziel nach etwa dreifacher Reisezeit. |
 | +2 | Du stellst nach vielen Umwegen fest, dass du dein Ziel verfehlt hast. |
 | +3 | Du bist in die entgegengesetzte Richtung gereist. |
+
+Ein fehlgeschlagener Orientierungsversuch kann korrigiert werden, sobald man auf den Fehler aufmerksam gemacht wird.
+Das kann entweder durch den Hinweis eines anderen Reisenden oder der lokalen Bevölkerung geschehen oder wenn der eingeschlagene Weg offensichtlich unerwartet verläuft oder gar endet.
