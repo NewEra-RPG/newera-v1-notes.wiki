@@ -3,7 +3,7 @@ Als Kräuter zählen im Sinne dieses Talents jegliche Pflanzen und Pilze sowie T
 
 **Voraussetzung:** Naturkunde 1
 
-**Meisterschaft:** Naturkunde 3
+**Meisterschaft:** Naturkunde 5
 
 
 ### Spezialisierungen
