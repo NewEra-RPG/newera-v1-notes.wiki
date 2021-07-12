@@ -1,12 +1,35 @@
 # Talente
 
-## Situationstalente
+## Talent-Typen
+
+### Abenteuer-Talente
+
+Abenteuer-Talente geben einen Vorteil in beschriebenen Situationen, in denen sich Abenteurer häufig wiederfinden.
+
+### Berufs-Talente
+
+Berufs-Talente sind breiter aufgestellte Talente, welche eher selten Anwendung während eines Abenteuers finden.
+
+Sie ermöglichen es, beim Erstellen des Charakters und zwischen Abenteuern Geld zu finden oder Gegenstände herzustellen.
+
+
+## Talent-Übersicht
+
++ [Balancieren](../Balancieren)
++ [Fallenstellen](../Fallenstellen)
++ [Kräuterkunde](../Kräuterkunde)
++ [Trittsicherheit](../Trittsicherheit)
+
+
+
+---
+
 
 | Name | Beschreibung | Typische Fertigkeiten | Vorraussetzungen (Meisterschaft) |
 | -- | -- | -- | -- |
 | Balancieren | schmale und rutschige Wege überqueren | Akrobatik | Präzision 7 (13) |
 | Fallenstellen | Fallen entdecken, bauen, aufstellen und entschärfen | Naturkunde, Mechanik | Präzision 7 (13) |
-| Kräuterkunde | essbare, heilende und giftige Pflanzen erkennen | Naturkunde | Erkenntnis 7 (13) |
+
 | Navigieren | Richtung bestimmen, Straßen und Orte finden | Weltkunde| Erkenntnis 7 (13) |
 | Schlossknacken | Schlösser Öffnen oder Manipulieren | Mechanik | Präzision 7 (13) |
 | Springen | Hoch- und Weitpsrung, Kunstssprünge, Abrollen | Akrobatik | Athletik 7 (13) |
