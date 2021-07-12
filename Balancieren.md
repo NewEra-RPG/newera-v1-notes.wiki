@@ -2,11 +2,13 @@ Du kannst dein Gleichgewicht halten, selbst du auf schmalen Wegen, Balken oder s
 
 **Voraussetzung:** Akrobatik 1
 
-**Meisterschaft:** Akrobatik 3
+**Meisterschaft:** Akrobatik 5
 
 ### Aktionen
 
 #### Balancieren
+
+Präzision + Akrobatik
 
 | Bedingung | Schwierigkeit |
 | -- | -- |
@@ -16,7 +18,6 @@ Du kannst dein Gleichgewicht halten, selbst du auf schmalen Wegen, Balken oder s
 | Seil | 25 |
 | Wind | +5 bis +15 je nach Stärke |
 
-Präzision + Akrobatik
 
 | Ergebnis | Effekt |
 | -- | -- |
