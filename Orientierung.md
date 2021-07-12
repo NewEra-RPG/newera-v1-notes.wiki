@@ -6,6 +6,13 @@ Du kannst deinen eigenen Standpunkt und den dir bekannter Orte mithilfe verschie
 
 ### Spezialisierungen
 
+### Landmarken
+
+**Voraussetzung:** Aufmerksamkeit 2
+
+Du prägst dir automatisch ständig einprägsame Landmarken ein und kannst diese Nutzen, um dich zurechtzufinden und deinen Kurs zu korrigieren.
+
+
 ### Kartenlesen
 
 **Voraussetzung:** Sprache 2
