@@ -16,7 +16,7 @@ Du kannst sicher auf dem rutschigen Untergrund von Flüssen und Seen gehen, sola
 
 **Voraussetzung:** Klettern 2
 
-Du kannst sicher auf Kies, Steinen und Felsen bewegen.
+Du kannst dich sicher über Kies, Steinen und Felsen bewegen.
 
 ### Gehölz
 
