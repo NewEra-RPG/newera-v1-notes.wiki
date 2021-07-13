@@ -30,10 +30,10 @@ Wahrnehmung + Naturkunde
 | Bedingung | Schwierigkeit |
 | -- | -- |
 | wächst in der Umgebung nahezu überall | 12 |
-| wächst in der Umgebung häufig | 18 |
-| wächst in der Umgebung vereinzelt | 24 |
-| wächst in der Umgebung fast nicht | 30 |
-| wächst nicht während dieser Jahreszeit | +10 pro Jahreszeit Unterschied |
+| wächst in der Umgebung häufig | 16 |
+| wächst in der Umgebung vereinzelt | 20 |
+| wächst in der Umgebung fast nicht | 24 |
+| wächst nicht während dieser Jahreszeit | +6 pro Jahreszeit Unterschied |
 
 
 | Ergebnis | Effekt |
