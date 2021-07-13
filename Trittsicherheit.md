@@ -33,9 +33,9 @@ Athletik + Naturkunde
 
 | Bedingung | Schwierigkeit |
 | -- | -- |
-| leichtes Gelände (Straße, Platz, Bach) | 10 |
-| anspruchsvolles Gelände (Gebüsch, Furt, Kies) | 15 |
-| schwieriges Gelände (Dornengebüsch, spürbare Strömung, Felswüste, Abhang) | 25 |
+| leichtes Gelände (Straße, Platz, Bach) | 12 |
+| anspruchsvolles Gelände (Gebüsch, Furt, Kies) | 18 |
+| schwieriges Gelände (Dornengebüsch, spürbare Strömung, Felswüste, Abhang) | 24 |
 
 
 | Ergebnis | Effekt |
