@@ -37,7 +37,7 @@ Erkenntnis + Weltkunde
 | großer oder gut sichtbarer Ort (Stadt, Bergfestung, Gebirge, See, Fluss) | 10 |
 | kleinerer oder leicht zu verwechselnder Ort (Dorf, Wald, Hügel, Bach) | 20 |
 | unbekannter, schwer zu findender Ort (Hof, Lichtung, Teich) | 30 |
-| Entfernung | +5 für jede Tagesreise |
+| Entfernung | +3 für jede Tagesreise |
 
 
 | Ergebnis | Effekt |
