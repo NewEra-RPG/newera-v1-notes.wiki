@@ -15,11 +15,55 @@ Sie ermöglichen es, beim Erstellen des Charakters und zwischen Abenteuern Geld 
 
 ## Talent-Übersicht
 
-+ [Balancieren](../Balancieren)
-+ [Fallenstellen](../Fallenstellen)
-+ [Kräuterkunde](../Kräuterkunde)
-+ [Trittsicherheit](../Trittsicherheit)
+### Aktions-Talente
 
+Geben jeweils einen +1 Vorteil an sich, +1 Vorteil bei Meisterschaft und +1 Vorteil für Spezialisierung.
+
+
++ Alte Welt
+  + Alte Mechanismen
+  + Alte Orte
+  + Alte Sprache
++ Auflauern
++ Aufspüren
+  + Durckämmen
+  + Fährtenlesen
++ Beeinflussen
+  + Anlocken
+  + Anspornen
+  + Beruhigen
+  + Einschüchtern
+  + Provozieren
+  + Schmeicheln
++ Brauchtum
+  + je nach Region/Stadt
+  + &vellip;
++ Fallenstellen
++ Feuermachen
++ Fremdsprachen
+  + natürliche Sprachen
+  + &vellip;
++ Geländekenntnis
+  + Gewässer
+  + Gebirge
+  + Wälder
+  + Wüste
++ Gleichgewicht
++ Griffstärke
++ Kräuterkunde
++ Trittsicherheit
++ Orientieren
+  + Landmarken
+  + Kartenlesen
+  + Sternenkunde
++ Spähen
++ Stimmgewalt
++ Reiten
++ Verbergen
+  + Tarnen
+  + Untertauchen
+  + Verstecken
++ Wachsamkeit
 
 
 ---
