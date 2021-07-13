@@ -34,9 +34,9 @@ Erkenntnis + Weltkunde
 
 | Bedingung | Schwierigkeit |
 | -- | -- |
-| großer oder gut sichtbarer Ort (Stadt, Bergfestung, Gebirge, See, Fluss) | 10 |
-| kleinerer oder leicht zu verwechselnder Ort (Dorf, Wald, Hügel, Bach) | 20 |
-| unbekannter, schwer zu findender Ort (Hof, Lichtung, Teich) | 30 |
+| großer oder gut sichtbarer Ort (Stadt, Bergfestung, Gebirge, See, Fluss) | 12 |
+| kleinerer oder leicht zu verwechselnder Ort (Dorf, Wald, Hügel, Bach) | 18 |
+| unbekannter, schwer zu findender Ort (Hof, Lichtung, Teich) | 24 |
 | Entfernung | +3 für jede Tagesreise |
 
 
