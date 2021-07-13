@@ -12,11 +12,11 @@ Präzision + Akrobatik
 
 | Bedingung | Schwierigkeit |
 | -- | -- |
-| breite Mauer | 10 |
-| schmale Mauer | 15 |
-| Balken | 20 |
-| Seil | 25 |
-| Wind | +5 bis +15 je nach Stärke |
+| breite Mauer | 11 |
+| schmale Mauer | 13 |
+| Balken | 15 |
+| Seil | 17 + 1 pro Feld Spannweite |
+| Wind | +1 bis +10 je nach Stärke |
 
 
 | Ergebnis | Effekt |
