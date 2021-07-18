@@ -17,7 +17,7 @@ Ein Initiative-Wurf für einen Schwertkämpfer wäre also Wille + Klingenwaffen.
 
 ## Aktionen, Züge und Runden
 
-Ein Charakter kann pro Zug 2 Standard-Aktionen, eine Bewegungsaktion, eine Schnelle Aktionen und beliebig viele Freie Aktionen durchführen.
+Ein Charakter kann pro Zug eine Standard-Aktionen, eine Bewegungsaktion, eine Schnelle Aktionen und beliebig viele Freie Aktionen durchführen. Mehrere Schnelle Aktionen können statt einer Standard-Aktion durchgeführt werden. Wie viele genau, liegt im Ermessen des Spielleiters und sollte üblicherweise zwischen 1 und 3 liegen.
 
 Ein Zug besteht aus den Aktionen eines Charakters und aller daraus entspringenden Reaktionen anderer Charaktere.
 
