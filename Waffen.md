@@ -13,6 +13,12 @@ Außerdem muss das Ziel sich durch ein bedrohtes Feld an dem Charakter vorbei od
 ### Reichweite
 Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel während seines Zuges angreifen kann.
 
+| Name | Typ | Grundschaden | kritischer Schaden | Kraftbonus einhändig | Kraftbonus zweihändig | Effekte |
+| -- | -- | --: | --: | --: | --: | -- |
+| Dolch | Klinge, Stich, leicht | 4 | 1d12 | (KRA-6) * 1/6 | (KRA-2) * 1/4 | Verborgen |
+| Messer | Klinge, Schnitt, leicht | 6 | 1d8 | (KRA-6) * 1/4 | (KRA-2) * 1/2 | Werkzeug |
+| Kurzschwert | Klinge, Stich, mittel | 6 | 1d8 | (KRA-8) * 1/4 | (KRA-6) * 1/2 |  |
+
 
 ## Basis-Waffen
 
