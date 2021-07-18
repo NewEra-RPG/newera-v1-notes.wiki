@@ -13,12 +13,45 @@ Außerdem muss das Ziel sich durch ein bedrohtes Feld an dem Charakter vorbei od
 ### Reichweite
 Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel während seines Zuges angreifen kann.
 
-| Name | Typ | Grundschaden | kritischer Schaden | Kraftbonus einhändig | Kraftbonus zweihändig | Effekte |
-| -- | -- | --: | --: | --: | --: | -- |
-| Dolch | Klinge, Stich, leicht | 4 | 1d12 | (KRA-6) * 1/6 | (KRA-2) * 1/4 | Verborgen |
-| Messer | Klinge, Schnitt, leicht | 6 | 1d8 | (KRA-6) * 1/4 | (KRA-2) * 1/2 | Werkzeug |
-| Kurzschwert | Klinge, Stich, mittel | 6 | 1d8 | (KRA-8) * 1/4 | (KRA-6) * 1/2 |  |
+## Eigenschaften
 
+
+*Ringkampf*: Waffe kann ohne Nachteil im Ringkampf verwendet werden
+
+*Verborgen*: Vorteil auf Heimlichkeit, um die Waffe zu verbergen
+
+*Werkzeug*: Gibt Vorteil auf die Fertigkeit. Nachteil bei Verwendung im Kampf.
+
+:dagger: Klingenwaffe
+
+:hammer: Wuchtwaffe
+
+:broom: Stangenwaffe
+
+:dart: Wurfwaffe
+
+:bow_and_arrow: Fernwaffe
+
+:broken_heart: Grundschaden
+
+:crossed_swords: Nahkampf-Verteidigung
+
+:collision: Kritischer Schaden
+
+:muscle: Kraftbonus einhädnig (1h) bzw. zweihändig (2h)
+
+:weight_lifting: Gewicht
+
+:left_right_arrow: Reichweite
+
+| Name | Typ | :broken_heart: | :collision: | :muscle: 1h | :muscle: 2h | :crossed_swords: | :weight_lifting: | :left_right_arrow: | Effekte |
+| -- | -- | --: | --: | --: | --: | --: | --: | --: | -- |
+| Messer | :dagger: | 3 | 1d10 | (KRA-6) * &frac14; | (KRA-2) * &frac12; | 2 | | 0 | Verbergen |
+| Kurzschwert | :dagger: | 4 | 1d12 | (KRA-7) * &frac13; | (KRA-6) * &frac12; | 3 | | 0 | |
+| Breitschwert | :dagger: | 5 | 1d8 | (KRA-8) * &frac12; | (KRA-4) * &frac12; | 4 |  | 1 | |
+| Langschwert | :dagger: | 6 | 1d8 | (KRA-12) * &frac12; | (KRA-8) * 1 | 5 | 1 | 1 | |
+| Degen | :dagger: | 4 | 1d12 | (KRA-6) * &frac14; | (KRA-4) * &frac14; | 4 | | 1 | |
+| Speer | :broom: | 4 | 1d12 | (KRA-8) * &frac14; | (KRA-6) * &frac12; | 4 | | 2 | |
 
 ## Basis-Waffen
 
@@ -34,7 +67,6 @@ Die zugehörige Zahl gibt an, wie viele Felder weit ein Charakter ein Ziel währ
 | Fernwaffe | viel Reichweite |
 | Schild | Nahkampf- und Fernkampf-Verteidigungsbonus |
 
-## Eigenschaften
 
 ## Fernwaffen-Schwierigkeit
 
