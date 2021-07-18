@@ -35,3 +35,18 @@ Eine Runde besteht aus den Zügen aller gerade am Kampf beteiligten Charaktere.
 | Leichte Armbrust/Pistole nachladen | Standard-Aktion |
 | Schwere Armbrust/Gewehr nachladen | Runde |
 
+## Wunden
+
+Wunden werden für wichtige Charaktere einzeln aufgeschrieben.  
+Für gewöhnliche NPCs sind nur die beiden schwersten Wunden relevant.
+
+Ein Charakter ist *kampfunfähig*, wenn die Summe der beiden schwersten Wunden seine Zähigkeit übersteigt.
+
+Kampfunfähige Charaktere können sich mit halber Geschwindigkeit (3 Felder) bewegen, um sich zurückzuziehen.
+Sie müssen einen Zähigkeitswurf gegen den erlittenen Schaden bestehen, um sich mit normaler Geschwindigkeit bewegen oder Aktionen ausführen zu können. Bei einem Fehlschlag werden sie *ohnmächtig*.
+
+Ohnmächtige Charaktere können nicht mehr am Kampf teilnehmen.
+
+Die meisten Gegner ignorieren kampfunfähige oder ohnmächtige Charaktere, solange kampfähige Ziele anwesend sind.
+
+Ein Charakter ist sterbend, wenn die Summe der beiden schwersten Wunden seine Gesundheit (für Menschen 10 + Zähigkeit * 2) übersteigt.
