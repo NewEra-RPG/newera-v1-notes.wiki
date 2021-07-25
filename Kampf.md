@@ -27,13 +27,44 @@ Eine Runde besteht aus den Zügen aller gerade am Kampf beteiligten Charaktere.
 | -- | -- |
 | Angreifen | Standard-Aktion |
 | Kampfmanöver | Standard-Aktion |
-| Verteidigen | ??? |
 | Rufen | Freie Aktion |
 | Waffe Ziehen/Wechseln | Schnelle Aktion |
 | Gegenstand aus Inventar kramen | Runde |
 | Pfeil einlegen | Schnelle Aktion |
 | Leichte Armbrust/Pistole nachladen | Standard-Aktion |
 | Schwere Armbrust/Gewehr nachladen | Runde |
+
+## Angreifen
+
+### Nahkampf-Angriff
+
+*Nahkampfangriff*-Wurf: ```Geschick oder Athletik + Kampffertigkeit + Würfelpool```
+
+*Nahkampfverteidigung*: ```Geschick + Kampffertigkeit + Nahkampfverteidigungsbonus der Waffe```
+
+*Nahkampfschaden*: ```Grundschaden der Waffe + Kraftbonus```
+
+Wenn der Nahkampfangriffs-Wurf die Nahkampfverteidigung des Ziels erreicht oder überbietet, erleidet das Ziel Nahkampfschaden.
+
+Der *Durchbrechende Schaden* ist der Nahkampfschaden abzüglich des *Schutz*-Wertes der Rüstung des Ziels und erzeugt eine entsprechende *Wunde*.
+
+Bei einem kritischen Erfolg wird der Schaden für jede Stufe um einen *kritischen Schadenswürfel* erhöht.
+
+
+### Fernkampf-Angriff
+
+*Fernkampfangriff*-Wurf: ```Präzision oder Geschick + Kampffertigkeit + Würfelpool```
+
+Schwierigkeit: Je nach Waffe; Bogen z.B. 15 + 1/2 pro Feld
+
+TODO: Schilde?
+
+
+## Kampfmanöver
+
+### Präzisionsangriff
+
+
 
 ## Wunden
 
