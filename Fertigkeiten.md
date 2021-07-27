@@ -17,8 +17,10 @@ Charaktere erhalten pro Charakterstufe *Fertigkeitspunkte (FP)* in Höhe ihrer E
 ||||| Tierkunde|
 ||||| Weltkunde |
 
-Fertigkeiten können beliebig gelernt werden, indem Fertigkeitspunkte darauf verteilt werden.  
-Jede Stufe kostet mehr FP:
+## Fertigkeitsstufen
+
+Fertigkeiten können beliebig gelernt werden, indem FP darauf verteilt werden.  
+Jede Fertigkeitsstufe kostet mehr FP:
 
 | Stufe | FP pro Stufe | FP insgesamt |
 | --: | --: | --: |
