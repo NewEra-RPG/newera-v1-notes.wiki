@@ -1,36 +1,31 @@
 # Fertigkeiten
 
-| Name | Beschreibung | Standard-Attribut |
-| -- | -- | -- |
-| Akrobatik | Gleichgewicht, Sprünge, Fall Abrollen | Athletik |
-| Aufmerksamkeit | Bewegung Entdecken, Suchen, Wache Halten | Wahrnehmung |
-| Auftreten | rhetorische, musikalische oder tänzerische Darbietung | Charisma |
-| Beherrschung | Furcht, Verführung, Schmerz, Verwirrung widerstehen | Wille |
-| Chemie | chemische Substanzen extrahieren und verbinden | Wissen |
-| Empathie | Emotionen erkennen, Trösten, Handlungen nachvollziehen | Erkenntnis|
-| Fernwaffen | Bogen, Armbrust, Pistole, Gewehr, Geschütze | Präzision |
-| Fingerfertigkeit | Knoten knüpfen/öffnen, Taschentricks, Diebstahl | Präzision |
-| Führung | zu Handlungen antreiben, Moral verbessern, Gruppen organisieren | Charisma |
-| Geschichte | historische Ereignisse, Personen, Dynastien einordnen | Wissen |
-| Geselligkeit | Freunde finden, Verführen, Gerüchte austauschen | Charisma |
-| Heilkunde | Erste Hilfe, Wunden versorgen, Krankheiten behandeln | Wissen |
-| Heimlichkeit | Verstecken, Schleichen, Tarnen | Geschick |
-| Holzverarbeitung | Holz sammeln und zuschneiden, hölzerne Waffen, Werkzeuge, Fahrzeuge und Gebäude herstellen, verändern, einschätzen und reparieren | Athletik |
-| Klettern | Bäume, Felsen, Fassaden erklimmen; Festhalten | Athletik |
-| Klingenwaffen | Messer, Schwerter, Säbel | Geschick |
-| Lenken | Landfahrzeuge fahren, Reit-, Zug- und Lasttiere führen | Geschick |
-| Mechanik | Fallen, Schlösser, Geräte und Maschinen bedienen | Präzision |
-| Metallverarbeitung | Erze erkennen und schmelzen, metallische Waffen, Werkzeuge und Rüstungen herstellen, verändern, einschätzen und reparieren | Athletik |
-| Nahkampf | Schlagen, Treten, Ringen | Athletik |
-| Nahrungszubereitung | Kochen und Backen, Konservieren, Schlachten | Erkenntnis |
-| Naturkunde | Fährtenlesen, Nahrung und Feuerholz finden | Erkenntnis |
-| Schwimmen | Gewässer durchqueren, Tauchen, Wasserrettung | Athletik |
-| Sprache | Reden formulieren, Sprachen erlernen, Bedeutungen erraten | Erkenntnis |
-| Stangenwaffen | Speere, Spieße, Lanzen, Stäbe | Geschick |
-| Stemmen | Tragen, Aufbrechen, Schieben, Ziehen | Kraft |
-| Stoffverarbeitung | Fäden spinnen, Kleidung, Zelte, Segel und Gegenstände aus Stoffen herstellen, verändern, einschätzen und reparieren | Präzision |
-| Täuschen | Lügen, Verkleiden, Nachahmen | Charisma |
-| Tierkunde | Tiere anlocken, beruhigen oder provozieren, einschätzen und trainieren | Erkenntnis |
-| Weltkunde| Wege finden, Landschaften, Gesteine und Böden kennen, Wetter einschätzen | Wissen |
-| Wurfwaffen | Steine, Wurfmesser-, -äxte, -speere | Geschick |
-| Wuchtwaffen | Stöcke, Keulen, Hämmer | Athletik |
+## Fertigkeitspunkte
+
+Charaktere erhalten pro Charakterstufe *Fertigkeitspunkte (FP)* in Höhe ihrer Erkenntnis-Stufe und zusätzlich 10 auf Charakterstufe 1.
+
+## Fertigkeiten nach Kategorie
+
+| Körper | Gesellschaft | Handwerk | Kampf | Bildung |
+| -- | -- | -- | -- | -- |
+| Akrobatik | Auftreten | Holzverarbeitung | Fernwaffen | Geschichte |
+| Heimlichkeit | Bedrohen | Mischkunst| Klingenwaffen | Heilkunde |
+| Klettern | Führen | Metallverarbeitung | Nahkampf | Kriegskunst |
+| Lenken | Plaudern | Nahrungszubereitung | Stangenwaffen | Mechanismen |
+| Schwimmen | Täuschen | Steinverarbeitung | Wurfwaffen | Naturkunde |
+| Stemmen | Verhandeln | Stoffverarbeitung | Wuchtwaffen | Sprache |
+||||| Tierkunde|
+||||| Weltkunde |
+
+Fertigkeiten können beliebig gelernt werden, indem Fertigkeitspunkte darauf verteilt werden.  
+Jede Stufe kostet mehr FP:
+
+| Stufe | FP pro Stufe | FP insgesamt |
+| --: | --: | --: |
+| 1 | 1 | 1 |
+| 2 | 2 | 3 |
+| 3 | 3 | 6 |
+| 4 | 4 | 10 |
+| 5 | 6 | 16 |
+| 6 | 8 | 24 |
+| 7 | 10 | 34 |
