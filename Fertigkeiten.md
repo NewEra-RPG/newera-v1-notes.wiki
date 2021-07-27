@@ -13,7 +13,7 @@ Charaktere erhalten pro Charakterstufe *Fertigkeitspunkte (FP)* in Höhe ihrer E
 | Klettern | Führen | Metallverarbeitung | Nahkampf | Kriegskunst |
 | Lenken | Plaudern | Nahrungszubereitung | Stangenwaffen | Mechanismen |
 | Schwimmen | Täuschen | Steinverarbeitung | Wurfwaffen | Naturkunde |
-| Stemmen | Verhandeln | Stoffverarbeitung | Wuchtwaffen | Sprache |
+| Stemmen | Verhandeln | Stoffverarbeitung | Wuchtwaffen | Sprachkunde |
 ||||| Tierkunde|
 ||||| Weltkunde |
 
