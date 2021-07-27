@@ -2,7 +2,7 @@
 
 ## Fertigkeitspunkte
 
-Charaktere erhalten pro Charakterstufe *Fertigkeitspunkte (FP)* in Höhe ihrer Erkenntnis-Stufe und zusätzlich 10 auf Charakterstufe 1.
+Charaktere erhalten pro Charakterstufe *Fertigkeitspunkte (FP)* in Höhe ihrer Erkenntnis-Stufe und zusätzlich 20 auf Charakterstufe 1.
 
 ## Fertigkeiten nach Kategorie
 
