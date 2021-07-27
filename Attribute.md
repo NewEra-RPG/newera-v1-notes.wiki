@@ -1,5 +1,10 @@
 # Attribute
 
+## Attributpunkte
+
+(Menschliche) Charaktere erhalten 2 *Attributpunkte (AP)* auf Charakterstufe 1. Helden erhalten 4.
+Jede weitere Charakterstufe gibt einen Attributpunkt.
+
 ## Kombinationen
 
 | Primäres Attribut | Primäres Attribut |Sekundäres Attribut |
@@ -9,6 +14,36 @@
 | Wahrnehmung | Wissen| Erkenntnis |
 | Wissen| Wille | Charisma |
 | Wille | Kraft | Zähigkeit |
+
+## Attributstufen
+
+Die 5 primären Attribute starten jeweils auf Stufe 10.  
+Ein Attribut zu steigern kostet zunehmend mehr AP.  
+Ein Attribut zu verringern setzt entsprechend viele AP frei.
+
+| Attributstufe | AP für Stufe | AP insgesamt |
+| --: | --: | --: |
+| 0 | -4 | -20 |
+| 1 | -3 | -16 |
+| 2 | -3 | -13 |
+| 3 | -2 | -10 |
+| 4 | -2 | -8 |
+| 5 | -2 | -6 |
+| 6 | -1 | -4 |
+| 7 | -1 | -3 |
+| 8 | -1 | -2 |
+| 9 | -1 | -1 |
+| 10 | 0 | 0 |
+| 11 | 1 | 1 |
+| 12 | 1 | 2 |
+| 13 | 1 | 3 |
+| 14 | 1 | 4 |
+| 15 | 2 | 6 |
+| 16 | 2 | 8 |
+| 17 | 2 | 10 |
+| 18 | 3 | 13 |
+| 19 | 3 | 16 |
+| 20 | 4 | 20 |
 
 ## Verwendung
 
