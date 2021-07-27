@@ -2,7 +2,8 @@
 
 ## Fertigkeitspunkte
 
-(Menschliche) Charaktere erhalten pro Charakterstufe *Fertigkeitspunkte (FP)* in Höhe ihrer Erkenntnis-Stufe und zusätzlich 20 auf Charakterstufe 1.
+(Menschliche) Charaktere erhalten pro Charakterstufe *Fertigkeitspunkte (FP)* in Höhe ihrer Erkenntnis-Stufe und zusätzlich 20 auf Charakterstufe 1.  
+Um sehr junge oder unerfahrene Charaktere zu erstellen, können die zusätzlichen Erfahrungspunkte reduziert werden.
 
 ## Fertigkeiten nach Kategorie
 
