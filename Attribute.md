@@ -9,10 +9,11 @@ Jede weitere Charakterstufe gibt einen Attributpunkt.
 
 | Primäres Attribut | Primäres Attribut |Sekundäres Attribut |
 | -- | -- | -- |
-| Kraft | Geschick | Athletik |
-| Geschick | Wahrnehmung | Präzision |
-| Wahrnehmung | Wissen| Erkenntnis |
-| Wissen| Wille | Charisma |
+| Kraft | Gewandtheit | Athletik |
+| Gewandtheit | Wahrnehmung | Reflexe |
+| Wahrnehmung | Intelligenz | Erkenntnis |
+| Intelligenz| Geschick | Charisma |
+| Geschick| Wille | Handwerk |
 | Wille | Kraft | Zähigkeit |
 
 ## Attributstufen
@@ -59,12 +60,19 @@ Situationen:
   + Personen oder schwere Gegenstände tragen
   + Fahrzeuge oder schwere Gegenstände schieben/ziehen
 
-### Geschicklichkeit
+### Gewandtheit
 
 Mechaniken:
 * Nahkampf-Angriffe
+
+
+### Geschick
+
+Mechaniken:
+* Überraschungsangriffe
 * Wurfangriffe/Leichte Gegenstände Werfen
-* Verteidigen
+* Fernkampf-Angriffe
+* Wunden Behandeln
 
 Situationen:
 * leichte körperliche Tätigkeiten mit wiederholten Bewegungsabläufen
@@ -91,10 +99,10 @@ Situationen:
   + Fuß- und Schleifspuren
 
 
-### Wissen
+### Intelligenz
 
 Mechaniken:
-* Talentpunkte
+* Anzahl lernbarer Talente
 
 Situationen:
 * Allgemeinwissen
@@ -137,12 +145,10 @@ Situationen:
   + Schmieden
 
 
-### Präzision
+### Reflexe
 
 Mechaniken:
-* Fernkampf-Angriffe
-* Überraschungsangriffe
-* Wunden Behandeln
+
 
 Situationen:
 * komplexe manuelle Tätigkeiten
@@ -155,7 +161,7 @@ Situationen:
 ### Erkenntnis
 
 Mechaniken:
-* Anzahl lernbarer Talente
+* Anzahl Fertigkeitspunkte
 * Eingebung (Spielleiter gibt einen Hinweis)
 
 Situationen:
@@ -195,3 +201,14 @@ Situationen:
   + Schmerz
   + Ersticken
 * Einschüchtern
+
+### Reflexe
+
+Mechaniken:
+* Verteidigen
+
+Situationen:
+* schnelle Reaktionen:
+  + Abrollen
+  + Falle ausweichen
+  + Balance zurückerlangen
