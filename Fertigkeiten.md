@@ -11,8 +11,8 @@ Um sehr junge oder unerfahrene Charaktere zu erstellen, können die zusätzliche
 | -- | -- | -- | -- | -- |
 | Akrobatik | Auftreten | Holzverarbeitung | Fernwaffen | Geschichte |
 | Heimlichkeit | Bedrohen | Mischkunst| Klingenwaffen | Heilkunde |
-| Klettern | Führen | Metallverarbeitung | Nahkampf | Kriegskunst |
-| Lenken | Plaudern | Nahrungszubereitung | Stangenwaffen | Mechanismen |
+| Klettern | Geselligkeit | Metallverarbeitung | Nahkampf | Kriegskunst |
+| Lenken | Führen | Nahrungszubereitung | Stangenwaffen | Mechanismen |
 | Schwimmen | Täuschen | Steinverarbeitung | Wurfwaffen | Naturkunde |
 | Stemmen | Verhandeln | Stoffverarbeitung | Wuchtwaffen | Sprachkunde |
 ||||| Tierkunde|
