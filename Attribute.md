@@ -9,7 +9,7 @@ Jede weitere Charakterstufe gibt einen Attributpunkt.
 
 | Name | mechanische Verwendung | generelle Verwendung |
 | -- | -- | -- |
-| Stärke | Nahkampfschaden, Traglast | schwere Dinge bewegen, Gegenstände zerstören, Klettern, Schwimmen, körperlich Einschüchtern |
+| Stärke | Nahkampfschaden, Traglast, Reichweite von Wurfwaffen | schwere Dinge bewegen, Gegenstände zerstören, Klettern, Schwimmen, körperlich Einschüchtern |
 | Geschick | Wurf- und Fernwaffen, Handwerk | Dinge herstellen oder reparieren, Wunden versorgen, künstlerische Auftritte |
 | Gewandtheit | Nahkampfangriffe, Ausweichen | körperlichen Schaden vermeiden, Reiten, tänzerische und akrobatische Auftritte |
 | Wissen | Fertigkeitspunkte | Allgemeinwissen, Forschung, Recherche, Argumentation |
