@@ -10,12 +10,12 @@ Jede weitere Charakterstufe gibt einen Attributpunkt.
 | Name | mechanische Verwendung | generelle Verwendung |
 | -- | -- | -- |
 | Stärke | Nahkampfschaden, Traglast, Reichweite von Wurfwaffen | schwere Dinge bewegen, Gegenstände zerstören, Klettern, Schwimmen, körperlich Einschüchtern |
-| Geschick | Wurf- und Fernwaffen, Handwerk | Dinge herstellen oder reparieren, Wunden versorgen, künstlerische und musikalische Auftritte |
-| Gewandtheit | Nahkampfangriffe, Ausweichen | körperlichen Schaden vermeiden, Reiten, tänzerische und akrobatische Auftritte |
+| Geschick | Wurf- und Fernwaffen, Handwerk | Dinge herstellen oder reparieren, Wunden versorgen, Kunst, Instrumente spielen |
+| Gewandtheit | Nahkampfangriffe, Ausweichen | körperlichen Schaden vermeiden, Reiten, Tanzen, Akrobatik |
 | Wissen | Fertigkeitspunkte | Allgemeinwissen, Forschung, Recherche, Argumentation |
 | Wahrnehmung | Hinterhalt/Fallen erkennen | Gefahren, Hinweise und Auffälligkeiten entdecken, Dinge finden |
-| Charisma | | Kontakte knüpfen, Menschen und Tiere beeinflussen, rhetorische und sängerische Auftritte |
-| Wille | Initiative, Wunden verkraften | Schmerzen, Ängsten, Versuchungen, Beeinflussung und Wirkung von Drogen widerstehen |
+| Charisma | | Kontakte knüpfen, Menschen und Tiere beeinflussen, Reden halten, Singen |
+| Wille | Initiative, Wunden verkraften | Schmerzen, Ängsten, Versuchungen, Beeinflussung und Wirkung von Drogen widerstehen, Bluffen |
 
 
 ## Attributstufen
