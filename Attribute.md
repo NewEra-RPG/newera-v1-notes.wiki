@@ -11,7 +11,7 @@ Jede weitere Charakterstufe gibt einen Attributpunkt.
 | -- | -- | -- |
 | Stärke | Nahkampfschaden, Traglast | schwere Dinge bewegen, Gegenstände zerstören, Klettern, Schwimmen, körperlich Einschüchtern |
 | Geschick | Wurf- und Fernwaffen, Handwerk | Dinge herstellen oder reparieren, Wunden versorgen, künstlerische Auftritte |
-| Gewandtheit | Nahkampfangriffe, Ausweichen | Schaden abwenden, Reiten, tänzerische und akrobatische Auftritte |
+| Gewandtheit | Nahkampfangriffe, Ausweichen | körperlichen Schaden vermeiden, Reiten, tänzerische und akrobatische Auftritte |
 | Wissen | Fertigkeitspunkte | Allgemeinwissen, Forschung, Recherche, Argumentation |
 | Wahrnehmung | Hinterhalt/Fallen erkennen | Gefahren, Hinweise und Auffälligkeiten entdecken, Dinge finden |
 | Charisma | | Kontakte knüpfen, Menschen und Tiere beeinflussen 
