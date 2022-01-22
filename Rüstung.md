@@ -42,20 +42,20 @@ Der Kostenfaktor steigt je nach Anzahl der Modifikationen an:
 | -- | --: | --: |
 | Kleidung | 1 | 1 |
 | Leichte Rüstung | 1 | 1 | 
-| Mittlere Rüstung | 2 | 2 |
-| Schwere Rüstung | 4 | 3 |
+| Mittlere Rüstung | 2 | 1 |
+| Schwere Rüstung | 4 | 2 |
 
 
 ### erleichtert
 
--1 Gewicht pro Slot
+-x Gewicht pro Slot
 
-| Rüstung | maximale Slots |
-| -- | --: |
+| Rüstung | maximale Slots | Gewicht pro Slot |
+| -- | --: | --: |
 | Kleidung | 0 | &mdash; |
-| Leichte Rüstung | 1 |
-| Mittlere Rüstung | 2 |
-| Schwere Rüstung | 4 |
+| Leichte Rüstung | 1 | 1 |
+| Mittlere Rüstung | 2 | 2 |
+| Schwere Rüstung | 4 | 3 |
 
 ## Beispiele
 
