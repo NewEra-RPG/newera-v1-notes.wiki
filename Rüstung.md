@@ -54,8 +54,8 @@ Der Kostenfaktor steigt je nach Anzahl der Modifikationen an:
 | -- | --: | --: |
 | Kleidung | 0 | &mdash; |
 | Leichte Rüstung | 1 | 1 |
-| Mittlere Rüstung | 2 | 2 |
-| Schwere Rüstung | 4 | 3 |
+| Mittlere Rüstung | 2 | 1 |
+| Schwere Rüstung | 4 | 2 |
 
 ## Beispiele
 
